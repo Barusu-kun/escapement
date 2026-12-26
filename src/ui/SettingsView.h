@@ -310,8 +310,10 @@ private:
     {
         const auto say = [] (const juce::String& s) { return [s] { return s; }; };
         return {
-            { .label = "Escapement", .text = say ("Version " + (juce::JUCEApplicationBase::getInstance() != nullptr ? juce::JUCEApplicationBase::getInstance()->getApplicationVersion() : juce::String ("-")) + ", MIT licence") },
-            { .label = "Built with", .text = say (juce::SystemStats::getJUCEVersion() + ", under the AGPLv3") },
+            { .label = "Escapement", .text = say ("Version " + (juce::JUCEApplicationBase::getInstance() != nullptr ? juce::JUCEApplicationBase::getInstance()->getApplicationVersion() : juce::String ("-"))) },
+            { .label = "Licence", .text = say ("Free software: AGPLv3 as a program, its own code also MIT. No warranty") },
+            { .label = "Source", .text = say ("github.com/Barusu-kun/escapement") },
+            { .label = "Built with", .text = say (juce::SystemStats::getJUCEVersion() + ". Based in part on the work of the Independent JPEG Group") },
             { .label = "Font", .text = say ("Inter, SIL Open Font License 1.1") },
             { .label = "Trademarks", .text = say ("VST and ASIO are trademarks of Steinberg Media Technologies GmbH") },
             { .label = "Privacy", .text = say ("The rig itself sends nothing over the internet") } };

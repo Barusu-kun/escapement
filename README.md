@@ -6,6 +6,10 @@ The escapement is the part of a piano's action that lets go of the hammer just b
 
 Windows only, tested on Windows 11. Made for the P-143 (USB 0499:1718); other pianos are only found if their name contains "Digital Piano", "P-145" or "Yamaha", and none of those has been tested.
 
+## Download
+
+A ready-made program is on the [Releases page](https://github.com/Barusu-kun/escapement/releases). Unzip it into a folder of its own and run `Escapement.exe`. It is not signed, so Windows may warn about an unknown publisher.
+
 ## What you need
 
 - For low delay through the piano: Yamaha's Steinberg USB Driver.
