@@ -1,0 +1,6 @@
+# Built, downloaded or personal
+build/
+external/
+logs/
+*.log
+*.state
